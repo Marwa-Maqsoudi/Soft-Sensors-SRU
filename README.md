@@ -2,7 +2,7 @@
 
 **Deux capteurs logiciels pour estimer les concentrations de H₂S et de SO₂ et assurer la continuité de la mesure lors d’une coupure simulée.**
 
-[Rapport PDF](Rapport_Soft_Sensors_SRU.pdf)
+[Démo interactive](https://marwa-maqsoudi.github.io/Soft-Sensors-SRU/) · [Rapport PDF](Rapport_Soft_Sensors_SRU.pdf)
 
 ![Rejeu d’une coupure commune pour les analyseurs H₂S et SO₂](resultats/figures/04_rejeu_coupure_sru.png)
 
