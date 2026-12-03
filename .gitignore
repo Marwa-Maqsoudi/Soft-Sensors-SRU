@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+/data/SRU_data_horodate.csv
+/config_local.py
